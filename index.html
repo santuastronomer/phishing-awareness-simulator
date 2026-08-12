@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h1>🛡️ Phishing Awareness Simulator</h1>
+        <p>Learn how to identify suspicious emails before they become a threat.</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>Can You Spot the Phish?</h2>
+        <p>
+            Review the simulated email below and decide whether it is
+            <strong>Phishing</strong> or <strong>Legitimate</strong>.
+        </p>
+
+        <div class="score">
+            Score: <span id="score">0</span> / <span id="total">0</span>
+        </div>
+    </section>
+
+    <section class="email-card">
+
+        <div class="email-header">
+            <div>
+                <strong>From:</strong>
+                security-alert@example-mail.com
+            </div>
+
+            <div>
+                <strong>Subject:</strong>
+                ⚠️ Urgent Account Verification Required
+            </div>
+        </div>
+
+        <div class="email-body">
+
+            <p>Hello User,</p>
+
+            <p>
+                We detected unusual activity on your account.
+                Your account will be suspended unless you verify
+                your information immediately.
+            </p>
+
+            <p>
+                Please click the button below to verify your account.
+            </p>
+
+            <button class="fake-link" id="suspiciousLink">
+                Verify My Account
+            </button>
+
+            <p>
+                Failure to verify within 24 hours may result in
+                permanent account suspension.
+            </p>
+
+            <p>
+                Thank you,<br>
+                Account Security Team
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="question">
+
+        <h2>What do you think?</h2>
+
+        <div class="choices">
+            <button class="choice phishing" onclick="checkAnswer('phishing')">
+                🚨 This is Phishing
+            </button>
+
+            <button class="choice legitimate" onclick="checkAnswer('legitimate')">
+                ✅ This is Legitimate
+            </button>
+        </div>
+
+        <div id="result" class="result hidden"></div>
+
+    </section>
+
+    <section class="learning">
+
+        <h2>🔍 Phishing Warning Signs</h2>
+
+        <div class="warning-grid">
+
+            <div class="warning">
+                <h3>⚠️ Urgency</h3>
+                <p>
+                    Attackers often create urgency to make users act
+                    without thinking.
+                </p>
+            </div>
+
+            <div class="warning">
+                <h3>🔗 Suspicious Links</h3>
+                <p>
+                    Always check where a link actually leads before
+                    clicking it.
+                </p>
+            </div>
+
+            <div class="warning">
+                <h3>📧 Unknown Sender</h3>
+                <p>
+                    Check whether the sender's address belongs to the
+                    legitimate organization.
+                </p>
+            </div>
+
+            <div class="warning">
+                <h3>🔐 Information Requests</h3>
+                <p>
+                    Be suspicious of messages asking for passwords,
+                    financial information, or sensitive data.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="tips">
+
+        <h2>🛡️ Stay Safe</h2>
+
+        <ul>
+            <li>Don't click suspicious links.</li>
+            <li>Verify the sender before responding.</li>
+            <li>Check the URL carefully.</li>
+            <li>Never share passwords through email.</li>
+            <li>Report suspicious messages to your organization.</li>
+        </ul>
+
+    </section>
+
+    <button class="reset" onclick="resetQuiz()">
+        🔄 Try Again
+    </button>
+
+</main>
+
+<footer>
+    <p>Phishing Awareness Simulator | Cybersecurity Educational Project</p>
+    <p>For educational purposes only. No real credentials are collected.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
